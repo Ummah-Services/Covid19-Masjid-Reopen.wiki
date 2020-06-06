@@ -40,15 +40,15 @@ The goal of this project is to provide a repository of tools to masjids to reope
 
 ## Masjid Admin Journey
 
-*Contacting musalis for a given salah can be done by opening the Google spreadsheet and looking at the available contact information. 
+* Contacting musalis for a given salah can be done by opening the Google spreadsheet and looking at the available contact information. 
 * Build tools to automate the notification as well so masjid admins do not need to manually send alerts. 
 * For folks unable to use reservation system, Masjids can allocate some reserved slots.
 
 ## Data Storage
 
-*Data is stored in distributed in spreadsheets that only Masjid Admins can access. 
-*QR code data is only local on the musali device. 
+* Data is stored in distributed in spreadsheets that only Masjid Admins can access. 
+* QR code data is only local on the musali device. 
 
-Conclusion: 
+## Conclusion: 
 
 Objective is to facilitate the requirements with low tech solution so that it is inclusive and does not require people to own smart phone. With smart phone, we can build better tooling but that shouldn't be a barrier. 
