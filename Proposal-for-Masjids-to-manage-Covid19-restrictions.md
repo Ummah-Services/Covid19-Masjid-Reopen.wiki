@@ -49,6 +49,15 @@ The goal of this project is to provide a repository of tools For masjids to reop
 * Data is stored in distributed in spreadsheets that only Masjid Admins can access. 
 * QR code data is only local on the musali device. 
 
+## Masjid Setup
+
+* Enroll each masjid to configure the following
+   Spreadsheet folder home.
+   Configuration of the masjid should also be in the spreadsheet. Configurable attributes are capacity, rules around how early check in available. 
+   Each masjid to have a unique URL that is using Plus Code of the masjid (https://plus.codes)
+   What authentication is required to access the screening tools? Maybe a password that is in the masjid configuration sheet also? 
+  
+
 ## Conclusion: 
 
 Objective is to facilitate the requirements with low tech solution so that it is inclusive and does not require people to own smart phone. With smart phone, we can build better tooling but that shouldn't be a barrier. 
