@@ -19,7 +19,7 @@ The goal of this project is to provide a repository of tools For masjids to reop
 ## Proposal
 
 * Use VCard based QR code as the fundamental way to exchange record of musalis. 
-* Provide tooling to generate QR code code, scan QR code and keep the information local to the masjid. 
+* Provide tooling to generate QR code, scan QR code and keep the information local to the masjid. 
 * Use local databases like masjid specific Google Spreadsheets to keep all of this data masjid local.
 * Since the solution is all standards based any one can build support through additional applications/tools. 
 
