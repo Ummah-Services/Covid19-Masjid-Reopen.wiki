@@ -58,6 +58,12 @@ The goal of this project is to provide a repository of tools For masjids to reop
    What authentication is required to access the screening tools? Maybe a password that is in the masjid configuration sheet also? 
   
 
+## How to enroll new masjid
+   * Setup a new folder on google drive. 
+   * Copy configuration sheet publicly available to the masjid specific folder masjid just created. 
+   * Add the mapping of google folder to masjid registry using plus code. 
+   * Share the google folder with the platform drive account so platform can read/write data
+
 ## Conclusion: 
 
 Objective is to facilitate the requirements with low tech solution so that it is inclusive and does not require people to own smart phone. With smart phone, we can build better tooling but that shouldn't be a barrier. 
