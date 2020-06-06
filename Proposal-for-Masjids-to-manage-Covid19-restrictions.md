@@ -2,7 +2,7 @@
 
 ## Goal
 
-The goal of this project is to provide a repository of tools to masjids to reopen with Covid19 restrictions in place. High level restrictions masjids are looking to solve for:
+The goal of this project is to provide a repository of tools For masjids to reopen with Covid19 restrictions in place. High level restrictions masjids are looking to solve for:
 
 1) Reduced capacity compared to normal occupancy. With Social Distancing rules in place, masjids are generally looking at significantly reduced capacity. This requires masjids to manage the musalis to avoid overcrowding. 
 
@@ -14,13 +14,13 @@ The goal of this project is to provide a repository of tools to masjids to reope
 
 * No centralized repository of data across masjids to be able to track musalis.
 
-* Open source all technology so community can review and it and improve on it. 
+* Open source all technology so community can review it and improve on it. 
 
 ## Proposal
 
 * Use VCard based QR code as the fundamental way to exchange record of musalis. 
 * Provide tooling to generate QR code code, scan QR code and keep the information local to the masjid. 
-* Use masjid specific Google Spreadsheets to keep all of this data masjid local.
+* Use local databases like masjid specific Google Spreadsheets to keep all of this data masjid local.
 * Since the solution is all standards based any one can build support through additional applications/tools. 
 
 ## Musali Journey
@@ -35,7 +35,7 @@ The goal of this project is to provide a repository of tools to masjids to reope
 * Few hours before the salah, reserve a slot. This will create a new row in the spreadsheet. Once all slots are booked, musalis will know about the status of the masjid and will not be able to access masjid. 
 
 ## Upon arrival at the masjid
-* Present the generated QR code to the scanner to confirm the attendance
+* Present the generated QR code to the scanner to confirm the attendance.
 * This could be done at a kiosk or a human with a scanner. 
 
 ## Masjid Admin Journey
