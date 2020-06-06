@@ -18,4 +18,37 @@ The goal of this project is to provide a repository of tools to masjids to reope
 
 ## Proposal
 
-Use VCard based QR code as the fundamental way to exchange record of musalis. 
+* Use VCard based QR code as the fundamental way to exchange record of musalis. 
+* Provide tooling to generate QR code code, scan QR code and keep the information local to the masjid. 
+* Use masjid specific Google Spreadsheets to keep all of this data masjid local.
+* Since the solution is all standards based any one can build support through additional applications/tools. 
+
+## Musali Journey
+
+## Setup
+* Use the QR Tool Generator to enter Name, Email Address and Phone number. 
+* Store the generated number on device as a photo (ideally as Wallpaper so it is accessible). 
+* Have a kiosk in masjid with a printer so folks who do not have access to tech, can do this at masjid. Once it is printed, they can bring the same paper every day. 
+
+
+## Planning to visit (Optional, only required if Masjid is using reservations). 
+* Few hours before the salah, reserve a slot. This will create a new row in the spreadsheet. Once all slots are booked, musalis will know about the status of the masjid and will not be able to access masjid. 
+
+## Upon arrival at the masjid
+* Present the generated QR code to the scanner to confirm the attendance
+* This could be done at a kiosk or a human with a scanner. 
+
+## Masjid Admin Journey
+
+*Contacting musalis for a given salah can be done by opening the Google spreadsheet and looking at the available contact information. 
+* Build tools to automate the notification as well so masjid admins do not need to manually send alerts. 
+* For folks unable to use reservation system, Masjids can allocate some reserved slots.
+
+## Data Storage
+
+*Data is stored in distributed in spreadsheets that only Masjid Admins can access. 
+*QR code data is only local on the musali device. 
+
+Conclusion: 
+
+Objective is to facilitate the requirements with low tech solution so that it is inclusive and does not require people to own smart phone. With smart phone, we can build better tooling but that shouldn't be a barrier. 
