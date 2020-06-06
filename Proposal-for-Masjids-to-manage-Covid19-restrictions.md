@@ -51,11 +51,11 @@ The goal of this project is to provide a repository of tools For masjids to reop
 
 ## Masjid Setup
 
-* Enroll each masjid to configure the following
-   Spreadsheet folder home.
-   Configuration of the masjid should also be in the spreadsheet. Configurable attributes are capacity, rules around how early check in available. 
-   Each masjid to have a unique URL that is using Plus Code of the masjid (https://plus.codes)
-   What authentication is required to access the screening tools? Maybe a password that is in the masjid configuration sheet also? 
+ Enroll each masjid to configure the following
+*     Spreadsheet folder home.
+*    Configuration of the masjid should also be in the spreadsheet. Configurable attributes are capacity, rules around how early check in available. 
+*    Each masjid to have a unique URL that is using Plus Code of the masjid (https://plus.codes)
+*    What authentication is required to access the screening tools? Maybe a password that is in the masjid configuration sheet also? 
   
 
 ## How to enroll new masjid
