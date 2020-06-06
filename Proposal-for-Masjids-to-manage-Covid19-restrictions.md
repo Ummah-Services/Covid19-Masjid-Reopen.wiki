@@ -52,6 +52,7 @@ The goal of this project is to provide a repository of tools For masjids to reop
 ## Masjid Setup
 
  Enroll each masjid to configure the following
+
 *     Spreadsheet folder home.
 *    Configuration of the masjid should also be in the spreadsheet. Configurable attributes are capacity, rules around how early check in available. 
 *    Each masjid to have a unique URL that is using Plus Code of the masjid (https://plus.codes)
